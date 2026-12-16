@@ -46,4 +46,4 @@ Thanks for helping improve the starter! This repo is open to contributions from 
 
 ## License
 
-By contributing, you agree your contributions are licensed under the repo's [MIT License](./LICENSE).
+By contributing, you agree your contributions are licensed under the repo's [PolyForm Noncommercial License 1.0.0](./LICENSE.md), and that Jagodana LLC may also offer them under its commercial license.
